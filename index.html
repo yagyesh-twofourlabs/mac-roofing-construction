@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mac Roofing &amp; Construction — Dallas &amp; Mesquite Roofing | (469) 688-3468</title>
+<meta name="description" content="Mac Roofing &amp; Construction installs and repairs residential roofs across Dallas and Mesquite, TX. GAF shingle systems, storm and hail repair, and free roof inspections. Call (469) 688-3468." />
+<meta property="og:title" content="Mac Roofing &amp; Construction — Dallas &amp; Mesquite Roofing" />
+<meta property="og:description" content="Residential roofing across Dallas &amp; Mesquite. GAF systems, storm repair, free inspections." />
+<meta property="og:image" content="./assets/banner-3.png" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2323292F'/%3E%3Cpath d='M6 17 16 8l10 9' fill='none' stroke='%23A23B2C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --graph:#23292F; --graph-2:#2F3942; --ink:#222831; --bg:#FAF8F4; --paper:#fff;
+    --brick:#A23B2C; --brick-dk:#82301F; --line:#E8E3DB; --muted:#5c6470; --sand:#E9C8A0;
+    --ease:cubic-bezier(0.23,1,0.32,1); --maxw:1200px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-weight:800;letter-spacing:-0.02em;line-height:1.06;color:var(--graph)}
+  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brick)}
+
+  .btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:1rem;padding:.95rem 1.5rem;border-radius:9px;transition:transform .16s var(--ease),background .2s,box-shadow .2s,border-color .2s;cursor:pointer;border:0}
+  .btn-primary{background:var(--brick);color:#fff;box-shadow:0 8px 22px -10px rgba(130,48,31,.7)}
+  .btn-primary:hover{background:var(--brick-dk)}.btn-primary:active{transform:scale(.97)}
+  .btn-ghost{background:transparent;color:var(--graph);border:1.5px solid rgba(35,41,47,.22)}
+  .btn-ghost:hover{border-color:var(--graph);background:rgba(35,41,47,.04)}.btn-ghost:active{transform:scale(.97)}
+  .btn-light{background:#fff;color:var(--graph)}.btn-light:hover{background:#f0ece5}.btn-light:active{transform:scale(.97)}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(250,248,244,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;color:var(--graph);font-size:1.08rem;letter-spacing:-.02em}
+  .brand .mark{width:38px;height:38px;border-radius:9px;background:var(--graph);display:grid;place-items:center;flex:none}
+  .nav-links{display:flex;gap:2rem;font-weight:600;font-size:.95rem}
+  .nav-links a{color:var(--ink);transition:color .2s}.nav-links a:hover{color:var(--brick)}
+  .nav-cta{display:flex;align-items:center;gap:1.1rem}
+  .phone{display:flex;align-items:center;gap:.5rem;font-weight:800;color:var(--graph);font-size:1.05rem;white-space:nowrap}
+
+  .hero{position:relative;min-height:620px;display:flex;align-items:center;color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(102deg,rgba(18,22,26,.95) 0%,rgba(18,22,26,.8) 44%,rgba(18,22,26,.32) 100%)}
+  .hero .wrap{position:relative;z-index:2;padding:78px 24px}
+  .hero-inner{max-width:640px}
+  .rating{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:.45rem .85rem;border-radius:999px;font-size:.9rem;font-weight:600;margin-bottom:1.4rem}
+  .stars{color:var(--sand);letter-spacing:1px}
+  .hero h1{color:#fff;font-size:clamp(2.35rem,5.3vw,4rem);margin-bottom:1.15rem}
+  .hero h1 .accent{color:var(--sand)}
+  .hero p.lede{font-size:1.16rem;color:rgba(255,255,255,.86);max-width:31em;margin-bottom:2rem}
+  .hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+  .hero-trust{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.8rem;border-top:1px solid rgba(255,255,255,.16)}
+  .hero-trust div{display:flex;align-items:center;gap:.55rem;font-size:.92rem;font-weight:600;color:rgba(255,255,255,.9)}
+  .hero-trust svg{color:var(--sand);flex:none}
+
+  .rise{opacity:0;transform:translateY(18px);animation:rise .7s var(--ease) forwards}
+  .d1{animation-delay:.05s}.d2{animation-delay:.16s}.d3{animation-delay:.27s}.d4{animation-delay:.38s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.rise{animation:none;opacity:1;transform:none}}
+
+  .strip{background:var(--graph);color:#fff}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;padding:30px 24px}
+  .strip .stat b{font-size:1.7rem;font-weight:800;color:#fff;letter-spacing:-.02em;display:block}
+  .strip .stat span{font-size:.85rem;color:rgba(255,255,255,.66);font-weight:600}
+
+  .sec{padding:92px 0}
+  .sec-head{max-width:640px;margin-bottom:3rem}
+  .sec-head.center{margin:0 auto 3rem;text-align:center}
+  .sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.7rem 0 .9rem}
+  .sec-head p{color:var(--muted);font-size:1.08rem}
+
+  .svc-layout{display:grid;grid-template-columns:1fr 1.55fr;gap:3.5rem;align-items:start}
+  .svc-aside h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:.7rem 0 1rem}
+  .svc-aside p{color:var(--muted);margin-bottom:1.7rem}
+  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:1.7rem 1.5rem;transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
+  .svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(35,41,47,.4);border-color:#ddd6cc}
+  .svc .ico{width:46px;height:46px;border-radius:11px;background:#F3E4DC;color:var(--brick);display:grid;place-items:center;margin-bottom:1.1rem}
+  .svc h3{font-size:1.15rem;margin-bottom:.45rem}
+  .svc p{font-size:.94rem;color:var(--muted)}
+
+  .work{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:220px;gap:14px}
+  .tile{position:relative;border-radius:12px;overflow:hidden;background:#1a1f24}
+  .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+  .tile:hover img{transform:scale(1.06)}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(15,18,21,.8),rgba(15,18,21,0) 55%)}
+  .tile .cap{position:absolute;left:0;bottom:0;z-index:2;padding:1rem 1.1rem}
+  .tile .cap b{display:block;font-size:.98rem;color:#fff;font-weight:700}
+  .tile.wide{grid-column:span 2}
+
+  .proc{background:transparent}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
+  .step{padding-top:1.3rem;border-top:3px solid var(--brick)}
+  .step .num{font-size:.85rem;font-weight:800;color:var(--brick);letter-spacing:.1em}
+  .step h3{font-size:1.15rem;margin:.5rem 0}
+  .step p{font-size:.94rem;color:var(--muted)}
+
+  .rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;max-width:880px}
+  .rev{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:1.7rem}
+  .rev .stars{font-size:1rem;margin-bottom:.8rem;color:var(--brick)}
+  .rev p{font-size:.97rem;color:var(--ink);margin-bottom:1.1rem}
+  .rev .who{font-weight:700;color:var(--graph);font-size:.95rem}
+  .rev .who span{display:block;font-weight:500;color:var(--muted);font-size:.83rem}
+
+  .cta{background:linear-gradient(120deg,var(--brick) 0%,var(--brick-dk) 100%);color:#fff;text-align:center;border-radius:20px;padding:64px 32px}
+  .cta h2{color:#fff;font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:.9rem}
+  .cta p{color:rgba(255,255,255,.9);font-size:1.1rem;max-width:35em;margin:0 auto 2rem}
+  .cta .hero-actions{justify-content:center}
+
+  .areas{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.6rem;justify-content:center}
+  .areas span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.9rem;font-weight:600;color:var(--graph)}
+
+  footer{background:var(--graph);color:rgba(255,255,255,.75);padding:64px 0 30px}
+  .foot{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.12)}
+  .foot h4{color:#fff;font-size:1rem;margin-bottom:1rem;font-weight:700}
+  .foot .brand{color:#fff;margin-bottom:1rem}
+  .foot a{display:block;padding:.28rem 0;color:rgba(255,255,255,.72);transition:color .2s}.foot a:hover{color:#fff}
+  .foot p{font-size:.93rem;max-width:30em}
+  .foot-contact div{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:.7rem;font-size:.95rem}
+  .foot-contact svg{color:var(--sand);flex:none;margin-top:3px}
+  .copyright{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:1.7rem;font-size:.85rem;color:rgba(255,255,255,.5)}
+  .copyright a{color:rgba(255,255,255,.6)}
+
+  @media(max-width:920px){
+    .nav-links{display:none}
+    .svc-layout{grid-template-columns:1fr;gap:2rem}
+    .gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.tile.wide{grid-column:auto}
+    .steps{grid-template-columns:1fr 1fr}
+    .rev-grid{grid-template-columns:1fr}
+    .strip .wrap{grid-template-columns:1fr 1fr;gap:1.6rem}
+    .foot{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    .phone span{display:none}.nav-cta .btn-ghost{display:none}
+    .hero{min-height:540px}.hero h1{font-size:2.2rem}
+    .sec{padding:64px 0}
+    .svc-grid{grid-template-columns:1fr}
+    .gal{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .foot{grid-template-columns:1fr}.cta{padding:48px 22px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 13 12 6l8 7" stroke="#A23B2C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 12.5V19h12v-6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      Mac Roofing <span style="font-weight:600;color:var(--muted);font-size:.85rem">&amp; Construction</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#work">Our work</a>
+      <a href="#process">How it works</a>
+      <a href="#areas">Service area</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone" href="tel:+14696883468"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.5 4h3l1.5 4-2 1.3a12 12 0 0 0 5.2 5.2L15.5 16l4 1.5v3a1.5 1.5 0 0 1-1.6 1.5C10 21.4 2.6 14 2 5.6A1.5 1.5 0 0 1 3.5 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>(469) 688-3468</span></a>
+      <a class="btn btn-ghost" href="#contact">Free inspection</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg"><img src="./assets/banner-3.png" alt="Mac Roofing crew installing a new shingle roof in the Dallas area" /></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="rating rise d1"><span class="stars">★★★★★</span> 5.0 on Google</div>
+      <h1 class="rise d2">Dallas &amp; Mesquite<br/>roofing that's done<br/><span class="accent">right the first time.</span></h1>
+      <p class="lede rise d3">Mac Roofing &amp; Construction installs and repairs residential roofs across the Dallas metro — GAF shingle systems, storm and hail repair, and free, no-pressure inspections.</p>
+      <div class="hero-actions rise d4">
+        <a class="btn btn-primary" href="#contact">Get my free inspection
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn-light" href="tel:+14696883468">Call (469) 688-3468</a>
+      </div>
+      <div class="hero-trust rise d4">
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>GAF shingle systems</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free roof inspections</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Insurance claims welcome</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="stat"><b>5.0★</b><span>Rated on Google</span></div>
+    <div class="stat"><b>GAF</b><span>Shingle systems installed</span></div>
+    <div class="stat"><b>$0</b><span>Inspections &amp; estimates</span></div>
+    <div class="stat"><b>Local</b><span>Dallas &amp; Mesquite crew</span></div>
+  </div>
+</div>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="svc-layout">
+      <div class="svc-aside">
+        <span class="eyebrow">What we do</span>
+        <h2>Roofing and exterior work, done by our own crew</h2>
+        <p>From a quick repair to a full re-roof and the construction work around it, we handle the job start to finish — no subcontractor hand-offs, no surprises on the invoice.</p>
+        <a class="btn btn-primary" href="#contact">Book a free inspection</a>
+      </div>
+      <div class="svc-grid">
+        <div class="svc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 12 12 4l9 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 11v8h12v-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Roof replacement</h3><p>Full tear-off and re-roof with GAF shingle systems, proper underlayment, and a clean job site.</p></div>
+        <div class="svc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 3 5 14h6l-1 7 9-11h-6l1-7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><h3>Storm &amp; hail repair</h3><p>Fast leak and storm-damage repair after North Texas weather, sealed so it stays fixed.</p></div>
+        <div class="svc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><h3>Free inspections</h3><p>An honest look at your roof with photos — and a straight answer on repair vs. replace.</p></div>
+        <div class="svc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 20h16M6 20V9l6-4 6 4v11M10 20v-5h4v5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><h3>Exterior construction</h3><p>Siding, gutters, fencing, and the exterior work that goes with a roof — handled by one crew.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec work" id="work">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Our work</span><h2>Real roofs, real crew, real trucks in your driveway</h2><p>A few jobs from around the Dallas metro — the kind of work you'll get on your own home.</p></div>
+    <div class="gal">
+      <div class="tile wide"><img src="./assets/banner-2.png" alt="Mac Roofing crew replacing a residential roof in Dallas"/><div class="cap"><b>Residential re-roof, Dallas metro</b></div></div>
+      <div class="tile"><img src="./assets/gallery-1.png" alt="Mac Roofing and Construction branded work truck"/><div class="cap"><b>Our crew on the way</b></div></div>
+      <div class="tile"><img src="./assets/gallery-5.png" alt="GAF underlayment installed on a roof deck"/><div class="cap"><b>GAF system install</b></div></div>
+      <div class="tile"><img src="./assets/gallery-3.png" alt="Mac Roofing crew member working on a roof"/><div class="cap"><b>Repair in progress</b></div></div>
+      <div class="tile"><img src="./assets/gallery-6.png" alt="Completed residential roof replacement with crew and truck"/><div class="cap"><b>Job wrapped up</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec proc" id="process">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">How it works</span><h2>Four steps, no runaround</h2><p>You'll know what's happening and what it costs before we start.</p></div>
+    <div class="steps">
+      <div class="step"><div class="num">STEP 01</div><h3>Free inspection</h3><p>We get up on the roof, take photos, and show you exactly what we find.</p></div>
+      <div class="step"><div class="num">STEP 02</div><h3>Clear estimate</h3><p>A written, line-by-line quote — no pressure to sign on the spot.</p></div>
+      <div class="step"><div class="num">STEP 03</div><h3>We do the work</h3><p>Our own crew shows up on time, protects your property, and gets it done.</p></div>
+      <div class="step"><div class="num">STEP 04</div><h3>Clean &amp; warranty</h3><p>Full cleanup, a walkthrough, and a workmanship warranty behind the job.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Reviews</span><h2>What homeowners are saying</h2></div>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>"Mac's crew replaced our roof after a hailstorm and the whole thing was painless. On time, cleaned up every nail, and the price matched the quote exactly."</p><div class="who">Homeowner<span>Mesquite, TX</span></div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"Called about a leak, they came out the same day, climbed up and showed me photos. Fixed it fast and didn't try to upsell me a whole roof. Will use again."</p><div class="who">Homeowner<span>Dallas, TX</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="areas">
+  <div class="wrap" style="max-width:900px;text-align:center">
+    <span class="eyebrow">Where we work</span>
+    <h2 style="font-size:clamp(1.8rem,3.4vw,2.5rem);margin:.7rem 0 1rem">Roofing across the Dallas metro</h2>
+    <p style="color:var(--muted)">Based in Mesquite and serving homeowners across the east Dallas metro. Not sure if we cover you? Just call.</p>
+    <div class="areas">
+      <span>Mesquite</span><span>Dallas</span><span>Garland</span><span>Balch Springs</span><span>Sunnyvale</span><span>Forney</span><span>Rowlett</span><span>Sachse</span><span>Seagoville</span><span>Rockwall</span><span>Richardson</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Get your free roof inspection</h2>
+      <p>Tell us what's going on with your roof and we'll set up a free inspection — honest photos, a clear estimate, and no pressure.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="tel:+14696883468"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.5 4h3l1.5 4-2 1.3a12 12 0 0 0 5.2 5.2L15.5 16l4 1.5v3a1.5 1.5 0 0 1-1.6 1.5C10 21.4 2.6 14 2 5.6A1.5 1.5 0 0 1 3.5 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Call (469) 688-3468</a>
+        <a class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="mailto:macroofing321@gmail.com">Email us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="brand"><span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 13 12 6l8 7" stroke="#A23B2C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 12.5V19h12v-6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Mac Roofing &amp; Construction</div>
+        <p>Local Dallas-metro roofing and exterior construction. GAF shingle systems, storm repair, and honest free inspections.</p>
+      </div>
+      <div class="foot-contact">
+        <h4>Get in touch</h4>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.5 4h3l1.5 4-2 1.3a12 12 0 0 0 5.2 5.2L15.5 16l4 1.5v3a1.5 1.5 0 0 1-1.6 1.5C10 21.4 2.6 14 2 5.6A1.5 1.5 0 0 1 3.5 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><a href="tel:+14696883468">(469) 688-3468</a></div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8"/></svg><a href="mailto:macroofing321@gmail.com">macroofing321@gmail.com</a></div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg><span>Mesquite, TX &amp; the Dallas metro</span></div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
+        <a href="#process">How it works</a>
+        <a href="#areas">Service area</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 Mac Roofing &amp; Construction. Licensed &amp; insured.</span>
+      <span><a href="#top">Back to top ↑</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
